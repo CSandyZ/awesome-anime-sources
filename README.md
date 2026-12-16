@@ -169,6 +169,7 @@ A curated list of all things anime - streaming/downloading/reading/tracking/foru
 * [anisearch.com](https://www.anisearch.com/anime/calendar)
 * [livechart.me](https://livechart.me)
 * [anichart.net](https://anichart.net/)
+* [AniDeck](https://anideck.us.ci/) - Browser-based anime tools with seasonal schedule, MAL vs AniList score comparison, and 3x3 grid maker.
 
 ### Forums
 * [4chan.org](https://boards.4channel.org/a/)
